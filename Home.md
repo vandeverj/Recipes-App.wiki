@@ -18,6 +18,6 @@
 
 [Cook Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Cook-Sequence-Diagram)
 
-[Delete Recipe Sequence Diagram]
+[Delete Recipe Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Delete-Recipe-Sequence-Diagram)
 
 [Rate Recipe Sequence Diagram]
