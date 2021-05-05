@@ -2,3 +2,4 @@
 
 [Functional Requirements Document](https://github.com/vandeverj/Recipes-App/wiki/Functional-Requirements-Document)
 
+[Final Use Case Diagram](https://github.com/vandeverj/Recipes-App/wiki/Final-Use-Case-Diagram)
