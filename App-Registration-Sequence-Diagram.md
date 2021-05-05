@@ -1,1 +1,1 @@
-[App Registration Sequence Diagram]
+[App Registration Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/App-Registration-Sequence-Diagram)
