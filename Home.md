@@ -9,3 +9,15 @@
 [Login Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Login-Sequence-Diagram)
 
 [Recipe Search Diagram Including Pick Recipe Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Recipe-Search-Diagram-Including-Pick-Recipe-Sequence-Diagram)
+
+[Check Ingredient Sequence Diagram]
+
+[Create Shopping List Sequence Diagram]
+
+[Purchase Ingredients Sequence Diagram]
+
+[Cook Sequence Diagram]
+
+[Delete Recipe Sequence Diagram]
+
+[Rate Recipe Sequence Diagram]
