@@ -12,7 +12,7 @@
 
 [Check Ingredient Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Check-Ingredient-Sequence-Diagram)
 
-[Create Shopping List Sequence Diagram]
+[Create Shopping List Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Create-Shopping-List-Sequence-Diagram)
 
 [Purchase Ingredients Sequence Diagram]
 
