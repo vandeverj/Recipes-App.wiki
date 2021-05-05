@@ -20,4 +20,4 @@
 
 [Delete Recipe Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Delete-Recipe-Sequence-Diagram)
 
-[Rate Recipe Sequence Diagram]
+[Rate Recipe Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Rate-Recipe-Sequence-Diagram)
