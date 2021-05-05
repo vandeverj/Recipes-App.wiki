@@ -1,1 +1,1 @@
-[Login Sequence Diagram]
+[Login Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Login-Sequence-Diagram)
