@@ -14,7 +14,7 @@
 
 [Create Shopping List Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Create-Shopping-List-Sequence-Diagram)
 
-[Purchase Ingredients Sequence Diagram]
+[Purchase Ingredients Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Purchase-Ingredients-Sequence-Diagram)
 
 [Cook Sequence Diagram]
 
