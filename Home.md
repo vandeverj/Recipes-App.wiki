@@ -7,3 +7,5 @@
 [App Registration Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/App-Registration-Sequence-Diagram)
 
 [Login Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Login-Sequence-Diagram)
+
+[Recipe Search Diagram Including Pick Recipe Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Recipe-Search-Diagram-Including-Pick-Recipe-Sequence-Diagram)
