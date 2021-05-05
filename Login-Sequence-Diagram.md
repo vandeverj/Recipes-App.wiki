@@ -1,1 +1,1 @@
-[Login Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Login-Sequence-Diagram)
+https://raw.githubusercontent.com/vandeverj/Recipes-App/main/pics/Vandever-Jacquelyn-Exercise-4.png
