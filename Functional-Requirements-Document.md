@@ -12,3 +12,6 @@
 |8| The user will serve and eat food prepared | High | None |
 |9| The user will buy needed ingredients| Medium | Extends from #4|
 |10| The user will eat meal prepared | High | Includes #7|
+|11| The user will delete the recipe | High | None |
+|12| The user will register for Recipe App| High | None |
+|13| The user will create a login | High | Includes #12|
