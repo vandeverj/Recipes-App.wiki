@@ -16,7 +16,7 @@
 
 [Purchase Ingredients Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Purchase-Ingredients-Sequence-Diagram)
 
-[Cook Sequence Diagram]
+[Cook Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Cook-Sequence-Diagram)
 
 [Delete Recipe Sequence Diagram]
 
