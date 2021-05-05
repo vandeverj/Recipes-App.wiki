@@ -1,1 +1,1 @@
-[App Registration Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/App-Registration-Sequence-Diagram)
+![](https://raw.githubusercontent.com/vandeverj/Recipes-App/main/pics/Vandever-Jacquelyn-Exercise-3.png)
