@@ -5,3 +5,5 @@
 [Final Use Case Diagram](https://github.com/vandeverj/Recipes-App/wiki/Final-Use-Case-Diagram)
 
 [App Registration Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/App-Registration-Sequence-Diagram)
+
+[Login Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Login-Sequence-Diagram)
