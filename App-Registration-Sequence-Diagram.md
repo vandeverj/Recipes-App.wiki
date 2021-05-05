@@ -1,3 +1,5 @@
+# App Registration Sequence Diagram
+
 |Register Use-Case: Function Sequence|
 |---|
 |Register(Email, Username, Password, VerifyPassword)|
