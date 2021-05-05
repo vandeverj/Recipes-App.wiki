@@ -10,7 +10,7 @@
 
 [Recipe Search Diagram Including Pick Recipe Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Recipe-Search-Diagram-Including-Pick-Recipe-Sequence-Diagram)
 
-[Check Ingredient Sequence Diagram]
+[Check Ingredient Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/Check-Ingredient-Sequence-Diagram)
 
 [Create Shopping List Sequence Diagram]
 
