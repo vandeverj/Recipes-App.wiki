@@ -2,10 +2,6 @@
 
 [Functional Requirements Document](https://github.com/vandeverj/Recipes-App/wiki/Functional-Requirements-Document)
 
-[Use-Case-Diagram-1](https://github.com/vandeverj/Recipes-App/wiki/Use-Case-Diagram-1)
-
-[Use-Case-Diagram-2](https://github.com/vandeverj/Recipes-App/wiki/Use-Case-Diagram-2)
-
 [Final Use Case Diagram](https://github.com/vandeverj/Recipes-App/wiki/Final-Use-Case-Diagram)
 
 [App Registration Sequence Diagram](https://github.com/vandeverj/Recipes-App/wiki/App-Registration-Sequence-Diagram)
